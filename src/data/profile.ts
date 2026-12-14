@@ -12,7 +12,7 @@ export const profile: Profile = {
   email: 'tejashkumar1316@gmail.com', 
   githubUrl: 'https://github.com/tejashhxd',
   linkedinUrl: 'https://www.linkedin.com/in/tejash-kumar-108185334/',
-  resumeUrl: '../public/resume/Tejash_Kumar_Resume.pdf',
+  resumeUrl: '/resume/Tejash_Kumar_Resume.pdf',
   socials: [
     {
       label: 'GitHub',
